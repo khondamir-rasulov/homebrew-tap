@@ -1,6 +1,6 @@
 cask "movie-duo" do
-  version "1.2"
-  sha256 "c2b2b748f205aeaa577f7253e327e86eaf3909483781d433da8e19ddf7b5d19f"
+  version "1.3"
+  sha256 "4decb97007088620909ae6591811460ebacce2bbb9f24a0bec7b8bc8d456857d"
 
   url "https://github.com/khondamir-rasulov/movie-duo/releases/download/v#{version}/Movie-Duo.dmg"
   name "Movie Duo"
